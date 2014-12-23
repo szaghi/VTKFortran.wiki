@@ -33,4 +33,4 @@ The importers are under developing.
 
 ### Parallel Architectures
 
-Lib\_VTK\_IO can handle multiple concurrent files and it is \b thread/processor-safe, meaning that it can be safely used into parallel architectures using OpenMP and/or MPI paradigms. Into section [[Parallel-benchmars]] some more details can be found.
+Lib\_VTK\_IO can handle multiple concurrent files and it is \b thread/processor-safe, meaning that it can be safely used into parallel architectures using OpenMP and/or MPI paradigms. Into section [[Parallel-benchmarks]] some more details can be found.

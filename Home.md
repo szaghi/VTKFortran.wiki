@@ -1,4 +1,4 @@
-### What is MaTiSSe.py?
+### What is Lib\_VTK\_IO?
 
 Lib\_VTK\_IO is a pure Fortran library to write and read data conforming the [VTK standard](http://www.vtk.org/);
 
