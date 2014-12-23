@@ -14,7 +14,7 @@ The author would like to thank all the users having indirectly contributed to th
 
 ### Why?
 
-Even though there are many wrappers/porting of the VTK source code (C++ code), there is not a Fortran one. This library is not a porting or a wrapper of the VTK code, but it is only an exporter/importer of VTK data format written in pure Fortran language (standard Fortran 2003) that can be used by Fortran coders (yes, there are still a lot of these brave coders...) without mixing Fortran with C++ language.
+Even though there are many wrappers/porting of the VTK source code (C++ code), there is not a Fortran one. This library is not a porting or a wrapper of the VTK code, but it is only an exporter/importer of VTK data format written in pure Fortran language (standard Fortran 2003) that can be used by Fortran coders (yes, there are still a lot of these brave coders...) without mixing Fortran with C++ language. Why VTK? Just read [[VTK and Co]].
 
 #### For whom?
 
@@ -24,7 +24,7 @@ Lib\_VTK\_IO is tailored for Fortran programmers that need to use visualization 
 
 Lib\_VTK\_IO provides a third way: use a _user-friendly_ library that already solves all conversion-related problems directly in Fortran.
 
-Many programmers have already integrated Lib\_VTK\_IO into they projects.
+Many programmers have already integrated Lib\_VTK\_IO into their projects.
 
 ### Documentations
 
