@@ -4,6 +4,7 @@
 * [[Main features]]
 * [[Todos]]
 * [[Parallel benchmarks]]
+* [[VTK and Co]]
 
 **[[Install]]**
 
