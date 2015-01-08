@@ -8,8 +8,8 @@ The code provided have been successfully compiled with the following compilers:
 Other compilers are not supported.
 
 Lib\_VTK\_IO relies on two other modules:
-+ [IR_Precision module](https://github.com/szaghi/IR_Precision).
-+ Lib_Base64 module.
++ [IR_Precision module](https://github.com/szaghi/Lib_VTK_IO/blob/master/src/IR_Precision.f90).
++ [Lib_Base64 module](https://github.com/szaghi/Lib_VTK_IO/blob/master/src/Lib_Base64.f90).
 
 The most easy way to compile Lib\_VTK\_IO is to use [FoBiS.py](https://github.com/szaghi/FoBiS) or use the provided makefile.
 
