@@ -11,14 +11,6 @@ Lib\_VTK\_IO is a pure Fortran library to write and read data conforming the [VT
 
 #### Main Topics
 
-|   Download   |   Compile   |   Usage   |
-|--------------|-------------|-----------|
-| [[Download]] | [[Compile]] | [[Usage]] |
-
-#### Other Documentations
-
-|    Benchmarks & Tests      |
-|----------------------------|
-| [[Parallel benchmarks]]    |
-| [[Structured grid test]]   |
-| [[Unstructured grid test]] |
+|   Download   |   Compile   |   Usage   |    Benchmarks           |
+|--------------|-------------|-----------|-------------------------|
+| [[Download]] | [[Compile]] | [[Usage]] | [[Parallel benchmarks]] |
