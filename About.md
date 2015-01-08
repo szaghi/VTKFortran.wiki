@@ -28,7 +28,7 @@ Many programmers have already integrated Lib\_VTK\_IO into their projects.
 
 ### Documentations
 
-Lib\_VTK_\IO documentations is hosted on GitHub. The [wiki](https://github.com/szaghi/Lib_VTK_IO/wiki) and the [README](https://github.com/szaghi/Lib_VTK_IO) are the main documentation resources. Detailed API documentation can be found on the [GitHub pages](http://szaghi.github.com/Lib_VTK_IO/index.html) of the project.
+Lib\_VTK\_IO documentations is hosted on GitHub. The [wiki](https://github.com/szaghi/Lib_VTK_IO/wiki) and the [README](https://github.com/szaghi/Lib_VTK_IO) are the main documentation resources. Detailed API documentation can be found on the [GitHub pages](http://szaghi.github.com/Lib_VTK_IO/index.html) of the project.
 
 ### Features
 

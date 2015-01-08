@@ -6,12 +6,14 @@
 * [[Parallel benchmarks]]
 * [[VTK and Co]]
 
-**[[Install]]**
+**[[Download and Compile|Download-Compile]]**
 
 * [[Requirements]]
 * [[Download]]
-* [[Compiling]]
+* [[Compile]]
 
 **[[Usage]]**
+
+* [[A Taste of Lib_VTK_IO|Taste]]
 
 * [[FAQ]]
