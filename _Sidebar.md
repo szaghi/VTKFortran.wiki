@@ -17,6 +17,10 @@
 * [[A Taste of Lib_VTK_IO|Taste]]
 * [[Getting-Started]]
 * [[Dig-deeper]]
+  + [[VTK-XML-files]]
+  + [[VTM-XML-files]]
+  + [[PVTK-XML-files]]
+  + [[VTK-legacy-files]]
 * [API documentations](http://szaghi.github.io/Lib_VTK_IO/index.html)
 
 * [[FAQ]]
