@@ -1,6 +1,5 @@
 To start using Lib\_VTK\_IO, you must import its main module:
 ```fortran
-...
 USE Lib_VTK_IO
 ```
 Now you have all the IO procedures available for saving your Fortran data into VTK compliant file. Presently, only the exporter is available. Exporting Fortran data must follow an ordered list of statements:
