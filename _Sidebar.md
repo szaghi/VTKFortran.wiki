@@ -15,5 +15,8 @@
 **[[Usage]]**
 
 * [[A Taste of Lib_VTK_IO|Taste]]
+* [[Getting-Started]]
+* [[Dig-deeper]]
+* [API documentations](http://szaghi.github.io/Lib_VTK_IO/index.html)
 
 * [[FAQ]]
