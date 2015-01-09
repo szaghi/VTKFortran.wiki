@@ -11,6 +11,7 @@
 * [[Requirements]]
 * [[Download]]
 * [[Compile]]
+* [[ChangeLog]]
 
 **[[Usage]]**
 
