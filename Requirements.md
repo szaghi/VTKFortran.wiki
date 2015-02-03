@@ -1,5 +1,5 @@
 ### Requirements for compiling Lib\_VTK\_IO
-Lib\_VTK\_IO is written in pure Fortran (standard 2003+). It relies on 2 auxiliary modules that are shipped within FLAP.
+Lib\_VTK\_IO is written in pure Fortran (standard 2003+). It relies on 2 auxiliary modules that are shipped within Lib\_VTK\_IO.
 
 You need:
 

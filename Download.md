@@ -25,7 +25,15 @@ that can be manually downloaded from the GitHub repository. However, to download
 git clone https://github.com/szaghi/Lib_VTK_IO
 ```
 Alternatively, you can directly download a release from GitHub server:
-#### v1.1.0
+### v1.2.0
+##### Download [ZIP](https://github.com/szaghi/Lib_VTK_IO/archive/v1.2.0.zip) ball or [TAR](https://github.com/szaghi/Lib_VTK_IO/archive/v1.2.0.tar.gz) one
+Stable Release. Fully backward compatible. Modern compiler required.
+
+### v1.1.1
+##### Download [ZIP](https://github.com/szaghi/Lib_VTK_IO/archive/v1.1.1.zip) ball or [TAR](https://github.com/szaghi/Lib_VTK_IO/archive/v1.1.1.tar.gz) one
+Stable Release. Fully backward compatible.
+
+### v1.1.0
 ##### Download [ZIP](https://github.com/szaghi/Lib_VTK_IO/archive/v1.1.0.zip) ball or [TAR](https://github.com/szaghi/Lib_VTK_IO/archive/v1.1.0.tar.gz) one
 Stable Release.
 
