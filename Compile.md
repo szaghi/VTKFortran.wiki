@@ -1,11 +1,17 @@
 Lib\_VTK\_IO has been developed on GNU/Linux architecture. Other OS are not supported (and in general there is no best alternative to GNU/Linux :-).
 
-The code provided have been successfully compiled with the following compilers:
+#### Compiler Support
+[![Compiler](https://img.shields.io/badge/GNU%20Gfortran%20Compiler-build%20pass%20with%20v4.9.2+-brightgreen.svg)]()
 
-- GNU gfortran (version 4.7.0+)
-- Intel Fortran Compiler ifort (version 12.0+)
+[![Compiler](https://img.shields.io/badge/Intel%20Fortran%20Compiler-build%20pass%20with%20v12.x+-brightgreen.svg)]()
 
-Other compilers are not supported.
+[![Compiler](https://img.shields.io/badge/IBM%20XL%20Fortran%20Compiler-not%20tested-yellow.svg)]()
+
+[![Compiler](https://img.shields.io/badge/g95%20Fortran%20Compiler-not%20tested-yellow.svg)]()
+
+[![Compiler](https://img.shields.io/badge/NAG%20Fortran%20Compiler-not%20tested-yellow.svg)]()
+
+[![Compiler](https://img.shields.io/badge/PGI%20Fortran%20Compiler-not%20tested-yellow.svg)]()
 
 Lib\_VTK\_IO relies on two other modules:
 + [IR_Precision module](https://github.com/szaghi/Lib_VTK_IO/blob/master/src/IR_Precision.f90).
