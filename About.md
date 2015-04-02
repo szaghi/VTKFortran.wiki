@@ -8,7 +8,9 @@
 * Stefano Zaghi, aka _szaghi_ <https://github.com/szaghi>
 
 ##### Contributors
-* not yet... be the first! More details can be found in [[CONTRIBUTING]].
+* _MarDiehl_ <https://github.com/MarDiehl>
+* _corentinroussel_ <https://github.com/corentinroussel>
+* be the next! More details can be found in [[CONTRIBUTING]].
 
 The author would like to thank all the users having indirectly contributed to the library development.
 
@@ -38,4 +40,4 @@ The main features are listed in [[Main features]].
 
 ## Copyrights
 
-The Lib\_VTK\_IO is an open source project, it is distributed under the [GPL v3](http://www.gnu.org/licenses/gpl-3.0.html). Anyone is interest to use, to develop or to contribute to Lib\_VTK\_IO is welcome. Take a look at the [contributing guidelines](CONTRIBUTING.md) for starting to contribute to the project.
+The Lib\_VTK\_IO is an open source project, it is distributed under a dual licensing system: the [GPL v3](http://www.gnu.org/licenses/gpl-3.0.html) and the [MIT](http://opensource.org/licenses/MIT) licenses. Anyone is interest to use, to develop or to contribute to FiNeR is welcome: you are free to select the GPL license for FOSS projects or the MIT one for commercial softwares. Take a look at the [contributing guidelines](CONTRIBUTING.md).
